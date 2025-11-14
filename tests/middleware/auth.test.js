@@ -1,0 +1,1 @@
+const auth = require("../../src/middleware/auth")
